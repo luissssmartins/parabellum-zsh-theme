@@ -1,7 +1,3 @@
-# Parabellum Default — igual ao prompt padrão do macOS (sem cores),
-# com a branch do git exibida após o diretório.
-#   usuario@host diretorio (branch) %
-
 setopt prompt_subst
 
 autoload -Uz add-zsh-hook vcs_info
